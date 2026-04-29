@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Data directory (too large for GitHub)
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS system files
+.DS_Store
+
+# Streamlit cache
+.streamlit/
